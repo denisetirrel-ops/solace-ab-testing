@@ -38,7 +38,7 @@ Ein kleines p beweist keinen Effekt, und ein sauberer Test hilft nichts, wenn di
 
 ## Ausführen
 
-Das Notebook wurde in Google Colab erstellt und enthält alle Ausgaben, man kann es also direkt auf GitHub lesen. Die CSV-Dateien (`solace_visits.csv`, `solace_daily_ops.csv`) stammen aus dem Kursmaterial und liegen nicht im Repo. Wer sie hat, legt sie neben das Notebook (in Colab fragt die Upload-Zelle danach) und führt alle Zellen aus.
+Das Notebook enthält alle Ausgaben, man kann es also direkt auf GitHub lesen. Die Daten liegen im Repo: `solace_visits.csv` und `solace_daily_ops.csv` sind fiktive Übungsdaten aus dem Kursmaterial, keine echten Patientendaten. Repo klonen, `pip install pandas numpy scipy statsmodels matplotlib seaborn`, Notebook öffnen und alle Zellen ausführen (die CSV-Dateien müssen neben dem Notebook liegen). Sollte die Vorschau auf GitHub wegen der Dateigröße nicht laden: [Notebook in nbviewer](https://nbviewer.org/github/denisetirrel-ops/solace-ab-testing/blob/main/solace_ab_testing_projekt.ipynb).
 
 ## English summary
 
@@ -46,6 +46,6 @@ Statistics project of my data analytics programme. A clinic chain asked whether 
 
 **Key findings:** Downtown keeps the promise on average (12.2 min [11.4; 12.9]), yet 27.9% of visits wait longer. Riverside waits 8.6 minutes longer [7.3; 9.8], a large effect (Cohen's d = 1.04). The SMS test should not run as planned: site, month and staff improvising would be inseparable from the SMS. A valid design randomises per appointment across all sites, about 470 appointments per group.
 
-The documents are in German.
+The documents are in German. The data (synthetic course data, no real patients) is included, so the notebook runs end to end.
 
 Author: [Denise Tirrel](https://www.linkedin.com/in/denise-tirrel)
